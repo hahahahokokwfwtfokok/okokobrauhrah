@@ -1,0 +1,184 @@
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-body {
+    flex: 1;
+    background-color: #ccc;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-body .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.main > * {
+    flex: 1;
+}
+
+.main .main-bottom {
+    border-top: 2px solid black;
+}
+
+.page-body .left2{
+    order: 3;
+}
+
+.page-body .left1, .page-body .left2 {
+    background-color: rgb(157, 255, 200);
+}
+
+
+.page-header, .page-footer {
+ 
+    background-color: rgb(255, 242, 140);
+}
+
+.page-header, .page-footer {
+    display: none;
+}
+
+.page-footer {
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(97, 97, 97);
+}
+
+.footer-lhs, .footer-rhs {
+    
+    display: flex;
+    gap: 0.5rem;
+    color: white;
+}
+
+.footer-lhs {
+    margin-left: 8rem;
+}
+.footer-rhs {
+    margin-right: 1rem;
+}
+.footer-lhs > div,
+.footer-rhs > div {
+    position: relative;
+
+    padding: 6px 1rem;
+    line-height: 0.5rem;
+}
+
+.footer-lhs > div:hover,
+.footer-rhs > div:hover {
+    background-color: rgb(168, 168, 168);
+    cursor: pointer;
+}
+
+.main-top--header {
+    padding: 0.5rem;
+    border-bottom: 2px solid black;
+}
+
+.main-top--body {
+    padding: 1rem;
+}
+
+.page-body .left1 ul,
+.page-body .left2 ul{
+
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+.page-body .left1 ul li,
+.page-body .left2 ul li{
+    padding: 2px 10px;
+    border: 1px solid black;
+}
+.page-body .left1 ul li:hover,
+.page-body .left2 ul li:hover {
+    background-color: rgb(42, 255, 134);
+    cursor: pointer;
+}
+
+li.currentlyselected {
+    background-color: rgb(168, 168, 168);
+}
+
+.page-body .left2 {
+    display: flex;
+    justify-content: center;
+}
+
+
+@media(min-width: 800px){
+    .page-footer {
+        
+        display: flex;
+    }
+    .page-header {
+        display: block;
+        border-bottom: 2px solid black;
+    }
+
+    .page-body {
+        flex-direction: row;
+    }
+
+    .page-body .left2{
+        order: unset;
+        flex: 2;
+        background-color: rgb(141, 199, 250);
+        justify-content:start;
+        border-right: 2px solid black;
+    }
+
+    .page-body .left1{             
+        flex: 1;/* allows it to grow */
+        border-right: 2px solid black;
+    }
+
+    .page-body .main {
+        flex: 10;
+    }
+
+    .main .main-top {
+        flex: 2;
+    }
+
+    .page-body .left1 ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .page-body .left2 ul {
+        flex-direction: column;
+        gap: 0;
+         width: 100%;
+        
+    }
+    .page-body .left1 ul li,
+    .page-body .left2 ul li{
+        padding: 5px 10px;
+        width: 100%;
+        border: none;
+      
+        
+    }
+    .page-body .left1 ul li {
+        border-right: none;
+    }
+    
+}
+
+
+.flexedrowdawg {
+    display: flex;
+    gap: 1rem;
+}
